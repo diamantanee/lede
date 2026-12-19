@@ -55,18 +55,95 @@ jobs:
             CONFIG_TARGET_x86=y
             CONFIG_TARGET_x86_64=y
             CONFIG_TARGET_x86_64_DEVICE_generic=y
-            CONFIG_GRUB_IMAGES=y
-            CONFIG_GRUB_EFI_IMAGES=y
-            CONFIG_TARGET_IMAGES_GZIP=y
-            CONFIG_TARGET_ROOTFS_SQUASHFS=y
-            CONFIG_JSON_OVERVIEW_IMAGE_INFO=y
-            CONFIG_USE_APK=y
-            CONFIG_LUCI_LANG_zh_Hans=y
-            CONFIG_PACKAGE_default-settings=y
-            CONFIG_PACKAGE_autocore-x86=y
-            CONFIG_PACKAGE_luci-i18n-base-zh-cn=y
-            CONFIG_PACKAGE_luci-app-package-manager=y
-            CONFIG_PACKAGE_luci-i18n-package-manager-zh-cn=y
+            CONFIG_NODEJS_ICU_SMALL=y
+            # CONFIG_PACKAGE_3proxy is not set
+            CONFIG_PACKAGE_adguardhome=y
+            # CONFIG_PACKAGE_automount is not set
+            CONFIG_PACKAGE_bash=y
+            # CONFIG_PACKAGE_coreutils is not set
+            # CONFIG_PACKAGE_dns2tcp is not set
+            # CONFIG_PACKAGE_etherwake is not set
+            # CONFIG_PACKAGE_flock is not set
+            CONFIG_PACKAGE_glib2=y
+            # CONFIG_PACKAGE_idn2 is not set
+            # CONFIG_PACKAGE_ipt2socks is not set
+            # CONFIG_PACKAGE_kmod-fs-exfat is not set
+            # CONFIG_PACKAGE_kmod-fs-ext4 is not set
+            # CONFIG_PACKAGE_kmod-fs-ntfs3 is not set
+            # CONFIG_PACKAGE_kmod-lib-crc16 is not set
+            # CONFIG_PACKAGE_kmod-nf-socket is not set
+            # CONFIG_PACKAGE_kmod-nft-socket is not set
+            # CONFIG_PACKAGE_kmod-scsi-core is not set
+            # CONFIG_PACKAGE_kmod-usb-storage is not set
+            # CONFIG_PACKAGE_kmod-usb-storage-extras is not set
+            # CONFIG_PACKAGE_kmod-usb-storage-uas is not set
+            CONFIG_PACKAGE_libatomic=y
+            CONFIG_PACKAGE_libattr=y
+            # CONFIG_PACKAGE_libcap-ng is not set
+            CONFIG_PACKAGE_libcares=y
+            CONFIG_PACKAGE_libdnet=y
+            CONFIG_PACKAGE_libffi=y
+            CONFIG_PACKAGE_libgmp=y
+            # CONFIG_PACKAGE_libidn2 is not set
+            CONFIG_PACKAGE_libmspack=y
+            # CONFIG_PACKAGE_libpcap is not set
+            CONFIG_PACKAGE_libpcre2=y
+            CONFIG_PACKAGE_libruby=y
+            CONFIG_PACKAGE_libtirpc=y
+            # CONFIG_PACKAGE_libuci-lua is not set
+            # CONFIG_PACKAGE_libunistring is not set
+            CONFIG_PACKAGE_libuv=y
+            # CONFIG_PACKAGE_lua-neturl is not set
+            CONFIG_PACKAGE_luci-app-adguardhome=y
+            # CONFIG_PACKAGE_luci-app-arpbind is not set
+            # CONFIG_PACKAGE_luci-app-autoreboot is not set
+            # CONFIG_PACKAGE_luci-app-ddns is not set
+            # CONFIG_PACKAGE_luci-app-design-config is not set
+            # CONFIG_PACKAGE_luci-app-filetransfer is not set
+            CONFIG_PACKAGE_luci-app-msd_lite=y
+            # CONFIG_PACKAGE_luci-app-nlbwmon is not set
+            CONFIG_PACKAGE_luci-app-openclash=y
+            # CONFIG_PACKAGE_luci-app-rclone_INCLUDE_rclone-ng is not set
+            # CONFIG_PACKAGE_luci-app-rclone_INCLUDE_rclone-webui is not set
+            # CONFIG_PACKAGE_luci-app-ssr-plus is not set
+            # CONFIG_PACKAGE_luci-app-ssr-plus_INCLUDE_GeoData is not set
+            # CONFIG_PACKAGE_luci-app-ssr-plus_INCLUDE_Http_Proxy is not set
+            # CONFIG_PACKAGE_luci-app-ssr-plus_INCLUDE_Mihomo is not set
+            CONFIG_PACKAGE_luci-app-udpxy=y
+            CONFIG_PACKAGE_luci-app-unblockneteasemusic=y
+            # CONFIG_PACKAGE_luci-app-upnp is not set
+            # CONFIG_PACKAGE_luci-app-vsftpd is not set
+            # CONFIG_PACKAGE_luci-app-wol is not set
+            CONFIG_PACKAGE_luci-i18n-msd_lite-zh-cn=y
+            CONFIG_PACKAGE_luci-i18n-udpxy-zh-cn=y
+            # CONFIG_PACKAGE_luci-lib-chartjs is not set
+            # CONFIG_PACKAGE_lyaml is not set
+            # CONFIG_PACKAGE_microsocks is not set
+            # CONFIG_PACKAGE_mihomo is not set
+            # CONFIG_PACKAGE_miniupnpd-nftables is not set
+            CONFIG_PACKAGE_msd_lite=y
+            CONFIG_PACKAGE_nano=y
+            # CONFIG_PACKAGE_nlbwmon is not set
+            CONFIG_PACKAGE_node=y
+            # CONFIG_PACKAGE_nping is not set
+            CONFIG_PACKAGE_open-vm-tools=y
+            # CONFIG_PACKAGE_resolveip is not set
+            CONFIG_PACKAGE_ruby=y
+            CONFIG_PACKAGE_ruby-bigdecimal=y
+            CONFIG_PACKAGE_ruby-date=y
+            CONFIG_PACKAGE_ruby-digest=y
+            CONFIG_PACKAGE_ruby-enc=y
+            CONFIG_PACKAGE_ruby-pstore=y
+            CONFIG_PACKAGE_ruby-psych=y
+            CONFIG_PACKAGE_ruby-stringio=y
+            CONFIG_PACKAGE_ruby-yaml=y
+            CONFIG_PACKAGE_udpxy=y
+            CONFIG_PACKAGE_unzip=y
+            # CONFIG_PACKAGE_v2ray-geoip is not set
+            # CONFIG_PACKAGE_v2ray-geosite is not set
+            # CONFIG_PACKAGE_vsftpd is not set
+            # CONFIG_PACKAGE_xray-core is not set
+            CONFIG_PCRE2_JIT_ENABLED=y
           )
           printf '%s\n' "${options[@]}" > .config
           make defconfig
